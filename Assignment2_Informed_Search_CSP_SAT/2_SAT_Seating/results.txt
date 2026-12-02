@@ -1,0 +1,15 @@
+SAT - SEATING 100 GUESTS AT 10 TABLES
+Men: 54, women: 46, conflict pairs: 250, together pairs: 20
+CNF: 23580 variables (1000 x-variables), 48121 clauses
+Result: SAT in 0.081 s
+Table  1: M6 W4  G1m G2m G3w G7m G9m G36m G50m G59w G72w G73w
+Table  2: M6 W4  G4m G5w G6m G8w G11m G12m G16m G17w G18w G20m
+Table  3: M4 W6  G10m G14w G19w G21w G23w G24m G25m G29m G93w G98w
+Table  4: M6 W4  G13m G15m G26m G28w G31w G35m G38m G60w G89m G99w
+Table  5: M6 W4  G22m G27m G32m G33w G39m G47w G53m G61w G84w G86m
+Table  6: M4 W6  G30w G34m G37w G40w G42m G43w G44w G45m G48w G81m
+Table  7: M5 W5  G46w G49w G51w G52m G56m G57m G58w G62m G63w G95m
+Table  8: M5 W5  G54w G55m G64w G65w G66m G68w G70w G77m G80m G83m
+Table  9: M6 W4  G67w G69m G78w G79m G82m G85m G87m G88w G91w G97m
+Table 10: M6 W4  G41m G71m G74w G75w G76m G90m G92w G94w G96m G100m
+All constraints satisfied: True
