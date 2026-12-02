@@ -46,8 +46,8 @@ python torso.py easy            # a single graph
 
 | Graph | GRASP constructions | SA steps | HV min-degree | HV GRASP | HV GRASP + SA | Width of the full graph (t = 0) |
 |---|---|---|---|---|---|---|
-| easy | 2,349 | 19,114 | 0.9506 | 0.9624 | **0.9629** | 20 → **19** |
-| medium | 147 | 6,989 | 0.4928 | 0.5091 | **0.5109** | 285 → **270** |
+| easy | 2,349 | 19,114 | 0.9506 | 0.9624 | **0.9629** | 25 → **19** |
+| medium | 147 | 6,989 | 0.4928 | 0.5091 | **0.5109** | 281 → **270** |
 | hard | 17 | 721 | 0.1010 | 0.1010 | **0.1025** | 499 |
 
 (HV computed as described in section 2; the official score may use another scaling. Pareto fronts are in `results.txt`.)
