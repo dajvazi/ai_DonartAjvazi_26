@@ -1,0 +1,59 @@
+BLOCKED N-QUEENS - A* search
+node limit = 3000
+
+===== N = 8, blocked = 6 cells (seed 1) =====
+h1 remaining           nodes =      22  time =    0.000 s  solved
+h2 forward-check       nodes =      17  time =    0.000 s  solved
+h3 constrainedness     nodes =     100  time =    0.002 s  solved
+h4 matching + h3 tie   nodes =      16  time =    0.000 s  solved
+Q...#...
+.....Q..
+.#.....Q
+..Q.....
+....#.Q.
+...Q....
+#Q.#..#.
+....Q...
+
+===== N = 16, blocked = 38 cells (seed 2) =====
+h1 remaining           nodes =      97  time =    0.002 s  solved
+h2 forward-check       nodes =      75  time =    0.002 s  solved
+h3 constrainedness     nodes =    3000  time =    0.399 s  limit reached
+h4 matching + h3 tie   nodes =      26  time =    0.003 s  solved
+....Q..#.#......
+..Q..#.#....#...
+.....Q..#..#....
+......#......Q..
+#...#.........#Q
+Q#..........##.#
+.#..#......Q..#.
+.#....Q#........
+#.#........#..Q.
+...Q#......#....
+...#......Q#..#.
+.......Q.#..#...
+.........Q...#.#
+.Q...#....#.#.#.
+............Q...
+#..#....Q.......
+
+===== N = 24, blocked = 144 cells (seed 3) =====
+h1 remaining           nodes =     109  time =    0.006 s  solved
+h2 forward-check       nodes =      91  time =    0.006 s  solved
+h3 constrainedness     nodes =    3000  time =    1.962 s  limit reached
+h4 matching + h3 tie   nodes =      26  time =    0.010 s  solved
+queen columns: [0, 8, 3, 23, 16, 2, 4, 18, 14, 5, 13, 20, 7, 15, 22, 19, 1, 10, 6, 11, 9, 12, 21, 17]
+
+===== N = 32, blocked = 153 cells (seed 4) =====
+h1 remaining           nodes =      42  time =    0.016 s  solved
+h2 forward-check       nodes =      38  time =    0.016 s  solved
+h3 constrainedness     nodes =    3000  time =    6.116 s  limit reached
+h4 matching + h3 tie   nodes =      36  time =    0.034 s  solved
+queen columns: [21, 25, 1, 20, 29, 10, 14, 11, 2, 0, 3, 17, 15, 22, 30, 27, 13, 28, 7, 19, 4, 9, 24, 18, 16, 12, 6, 23, 26, 5, 31, 8]
+
+===== N = 64, blocked = 409 cells (seed 5) =====
+h1 remaining           nodes =     250  time =    0.270 s  solved
+h2 forward-check       nodes =     197  time =    0.281 s  solved
+h3 constrainedness     nodes =    3000  time =   61.396 s  limit reached
+h4 matching + h3 tie   nodes =     100  time =    0.688 s  solved
+queen columns: [54, 25, 27, 15, 53, 16, 39, 41, 48, 62, 7, 0, 13, 59, 46, 50, 37, 21, 23, 5, 49, 19, 1, 4, 43, 24, 11, 55, 22, 32, 3, 57, 38, 42, 47, 45, 63, 52, 30, 8, 58, 61, 17, 60, 14, 28, 20, 31, 35, 6, 40, 44, 10, 33, 56, 9, 51, 34, 18, 26, 36, 2, 12, 29]
